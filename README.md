@@ -12,11 +12,11 @@ A full-stack e-commerce web application for browsing and purchasing electronic p
 
 \- \*\*Customer Login \& Registration\*\* — secure signup/login for customers
 
-\- \*\*Admin Panel\*\* — admin can add, update, and manage products
+\- \*\*Admin Panel\*\* — admin can add, view, edit, and delete products from inventory
 
-\- \*\*Product Catalog\*\* — customers can browse available electronics
+\- \*\*Product Catalog\*\* — customers can browse available electronics with live pricing and stock
 
-\- \*\*Shopping Cart\*\* — add products to cart before checkout
+\- \*\*Buy Flow\*\* — customers select a product and quantity, with instant order confirmation
 
 \- \*\*Order Summary\*\* — generates a final bill on checkout (payment gateway integration planned for a future version)
 
@@ -134,9 +134,11 @@ online-electronics-portal/
 
 &#x20;    ```
 
-&#x20;    http://localhost:8080/online-electronics-portal/
+&#x20;    http://localhost:8086/ONLINE\_ELECTRONICS\_PORTAL/
 
 &#x20;    ```
+
+&#x20;    (Port may vary based on your Tomcat configuration — check your `server.xml` or Eclipse server settings.)
 
 
 
@@ -144,15 +146,65 @@ online-electronics-portal/
 
 
 
-> Screenshots coming soon — to be added after deployment walkthrough.
+\### Home Page
+
+!\[Home Page](screenshots/home-page.png)
 
 
 
-| Login Page | Product Catalog | Cart |
+\### Admin Login
 
-|---|---|---|
+!\[Admin Login](screenshots/admin-login.png)
 
-| \_Add screenshot\_ | \_Add screenshot\_ | \_Add screenshot\_ |
+
+
+\### Customer Login
+
+!\[Customer Login](screenshots/customer-login.png)
+
+
+
+\### Admin Dashboard
+
+!\[Admin Dashboard](screenshots/admin-dashboard.png)
+
+
+
+\### Add Product (Admin)
+
+!\[Add Product](screenshots/add-product.png)
+
+
+
+\### Product Inventory (Admin View)
+
+!\[Product Inventory - Admin](screenshots/product-inventory-admin.png)
+
+
+
+\### Product Catalog (Customer View)
+
+!\[Product Catalog - Customer](screenshots/product-catalog-customer.png)
+
+
+
+\### Buy Product
+
+!\[Buy Product](screenshots/buy-product.png)
+
+
+
+\### Order Confirmation
+
+!\[Order Confirmed](screenshots/order-confirmed.png)
+
+
+
+\### Logout (Admin \& Customer)
+
+!\[Admin Logout](screenshots/admin-logout.png)
+
+!\[Customer Logout](screenshots/customer-logout.png)
 
 
 
